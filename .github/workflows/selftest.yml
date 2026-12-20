@@ -10,7 +10,7 @@ jobs:
     name: clean fixture passes
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: vendored tree is intact
         run: node scripts/verify-vendored.cjs
       - name: run action on a corpus whose claims agree
@@ -32,7 +32,7 @@ jobs:
     name: drifting fixture fails
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - id: run
         continue-on-error: true
         uses: ./
